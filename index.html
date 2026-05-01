@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Frosting Bakery | Handcrafted Cakes & Sweet Memories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Decorations Background -->
+    <div class="floating-decorations">
+        <span class="deco deco-1">🧁</span>
+        <span class="deco deco-2">🍰</span>
+        <span class="deco deco-3">🎂</span>
+        <span class="deco deco-4">✨</span>
+        <span class="deco deco-5">💗</span>
+        <span class="deco deco-6">🌸</span>
+        <span class="deco deco-7">🫧</span>
+        <span class="deco deco-8">⭐</span>
+        <span class="deco deco-9">💫</span>
+        <span class="deco deco-10">🍭</span>
+        <span class="deco deco-11">🎀</span>
+        <span class="deco deco-12">🍪</span>
+    </div>
+
+    <!-- Sparkle Effects Container -->
+    <div class="sparkles-container" id="sparkles"></div>
+
+<!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">🎂</span>
+                <span class="logo-text">Pink Frosting</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-badge">
+                <span class="badge-sparkle">✨</span>
+                <span>Artisan Baking</span>
+                <span class="badge-sparkle">✨</span>
+            </div>
+            <h1 class="hero-title">
+                Baked with <span class="highlight">Love</span>,<br>Served with <span class="highlight-pink">Joy</span>
+            </h1>
+            <p class="hero-desc">
+                Handcrafted cakes & pastries baked fresh daily with love. 
+                Making your celebrations sweeter, one bite at a time.
+            </p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/919876543210" target="_blank" class="btn btn-primary animate-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Order Now</span>
+                </a>
+<a href="#menu" class="btn btn-outline animate-btn">
+                    <span>View Menu</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="cake-display">
+                <div class="cake-glow animate-glow"></div>
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&h=500&fit=crop" 
+                     alt="Delicious Birthday Cake" 
+                     class="hero-cake animate-cake">
+                <div class="cake-sparkles">
+                    <span class="sparkle-item">✨</span>
+                    <span class="sparkle-item">⭐</span>
+                    <span class="sparkle-item">💫</span>
+                    <span class="sparkle-item">🌟</span>
+                </div>
+                <div class="floating-candy candy-1">🍬</div>
+                <div class="floating-candy candy-2">🍭</div>
+            </div>
+        </div>
+        <div class="scroll-indicator animate-bounce">
+            <span>Explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header animate-header">
+                <span class="section-subtitle">
+                    <span>🧁</span> Our Specialties <span>🧁</span>
+                </span>
+                <h2 class="section-title">Best Sellers</h2>
+                <p class="section-desc">Discover our most loved creations</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-card animate-card" data-delay="100">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=400&h=400&fit=crop" alt="Rainbow Cake">
+                        <div class="menu-badge">Best Seller</div>
+                        <div class="menu-hover-effects">
+                            <span class="hover-sparkle">✨</span>
+                            <span class="hover-sparkle">💗</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Rainbow Layer Cake</h3>
+                        <p>Six layers of vibrant funfetti with vanilla buttercream</p>
+                        <div class="menu-price">
+                            <span class="price-currency">₹</span>
+                            <span class="price-amount">1,499</span>
+                        </div>
+                        <button class="btn-order" onclick="orderNow('Rainbow Layer Cake')">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-card animate-card" data-delay="200">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1563729768-6af58466dfd9?w=400&h=400&fit=crop" alt="Strawberry Cake">
+                        <div class="menu-badge">Chef's Special</div>
+                        <div class="menu-hover-effects">
+                            <span class="hover-sparkle">✨</span>
+                            <span class="hover-sparkle">🍓</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Strawberry Dream</h3>
+                        <p>Fresh strawberry mousse layers with perfection</p>
+                        <div class="menu-price">
+                            <span class="price-currency">₹</span>
+                            <span class="price-amount">1,299</span>
+                        </div>
+                        <button class="btn-order" onclick="orderNow('Strawberry Dream Cake')">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-card animate-card" data-delay="300">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?w=400&h=400&fit=crop" alt="Chocolate Cake">
+                        <div class="menu-badge">Chocolate Favorite</div>
+                        <div class="menu-hover-effects">
+                            <span class="hover-sparkle">✨</span>
+                            <span class="hover-sparkle">🍫</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Chocolate Truffle</h3>
+                        <p>Rich dark chocolate ganache indulgence</p>
+                        <div class="menu-price">
+                            <span class="price-currency">₹</span>
+                            <span class="price-amount">1,599</span>
+                        </div>
+                        <button class="btn-order" onclick="orderNow('Chocolate Truffle Cake')">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-card animate-card" data-delay="400">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400&h=400&fit=crop" alt="Red Velvet">
+                        <div class="menu-badge">Classic</div>
+                        <div class="menu-hover-effects">
+                            <span class="hover-sparkle">✨</span>
+                            <span class="hover-sparkle">❤️</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Red Velvet Dream</h3>
+                        <p>Classic red velvet with cream cheese frosting</p>
+                        <div class="menu-price">
+                            <span class="price-currency">₹</span>
+                            <span class="price-amount">1,399</span>
+                        </div>
+                        <button class="btn-order" onclick="orderNow('Red Velvet Dream Cake')">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-header">
+                <span class="section-subtitle">
+                    <span>💬</span> Happy Customers <span>💬</span>
+                </span>
+                <h2 class="section-title">What They Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The most beautiful cake! Decoration was stunning and tasted divine. My daughter loved her birthday cake!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩</div>
+                        <div class="author-details">
+                            <h4>Priya Sharma</h4>
+                            <span>Birthday Cake</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Perfect for our anniversary! Fresh, flavorful, beautifully presented. Will definitely order again!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨</div>
+                        <div class="author-details">
+                            <h4>Rahul Verma</h4>
+                            <span>Anniversary Cake</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Amazing quality! Cake delivered fresh on time. Highly recommend Pink Frosting!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩</div>
+                        <div class="author-details">
+                            <h4>Anjali & Raj</h4>
+                            <span>Wedding Cake</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header animate-header">
+                <span class="section-subtitle">
+                    <span>📞</span> Get In Touch <span>📞</span>
+                </span>
+                <h2 class="section-title">Order Your Cake!</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card animate-card" data-delay="100">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>+91 98765 43210</p>
+                    <a href="https://wa.me/919876543210" target="_blank" class="contact-link">
+                        Chat Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="contact-card animate-card" data-delay="200">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>hello@pinkfrosting.com</p>
+                    <a href="mailto:hello@pinkfrosting.com" class="contact-link">
+                        Send Email <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="contact-card animate-card" data-delay="300">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Delivery</h3>
+                    <p>Across City</p>
+                    <a href="#" class="contact-link">
+                        Get Directions <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="cta-box animate-header">
+                <h3>🍰 Craving Something Sweet?</h3>
+                <p>Place your order now!</p>
+                <a href="https://wa.me/919876543210" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-icon">🎂</span>
+                        <span class="logo-text">Pink Frosting</span>
+                    </a>
+                    <p>Artisanal home baking made with love since 2020.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Menu</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Reviews</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fab fa-whatsapp"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> hello@pinkfrosting.com</li>
+                        <li><i class="fas fa-clock"></i> Daily 9AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Made with <span class="heart">❤️</span> by Pink Frosting Bakery
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
